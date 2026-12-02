@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bill-sort-v18.3.1';
+const CACHE_NAME = 'bill-sort-v1.0';
 const urlsToCache = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
   self.skipWaiting();
